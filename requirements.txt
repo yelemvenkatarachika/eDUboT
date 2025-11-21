@@ -1,0 +1,5 @@
+Flask
+ollama
+numpy
+scikit-learn
+requests

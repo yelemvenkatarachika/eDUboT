@@ -1,0 +1,18 @@
+# General Concepts in AI/ML
+Artificial intelligence (AI) is a field of computer science dedicated to solving cognitive problems commonly associated with human intelligence, such as learning, problem-solving, and pattern recognition.
+Machine Learning (ML) is a subset of AI that enables systems to automatically learn and improve from experience without being explicitly programmed. This is critical for adaptive systems like EduBot.
+Natural Language Processing (NLP) is used in EduBot to understand student queries and generate context-aware, human-like responses. Transformer models like BERT and GPT are state-of-the-art NLP techniques.
+
+# EduBot Technology Stack
+The core EduBot application is built on the MERN stack (MongoDB, Express.js, React, Node.js) for full-stack development, but the AI and data processing components use Python.
+For local LLM inference, EduBot leverages **Ollama** to run open-source models like Llama 3 or Mistral.
+Retrieval-Augmented Generation (RAG) is the primary architecture for the chatbot, combining the LLM's generative ability with an external knowledge base (this file).
+
+# Adaptive Learning Concepts
+Adaptive learning systems dynamically adjust the difficulty and content sequence to match a student's individual performance and pace. This addresses the "one-size-fits-all" problem of static systems.
+Item Response Theory (IRT) is a statistical modeling technique often used to measure student proficiency and question difficulty on the same scale, which informs the adaptive quiz logic in EduBot.
+Reinforcement Learning (RL) principles can be applied to adaptive quizzing to train the system to choose the *best* next question to maximize learning gain, not just match difficulty.
+
+# Quiz Generation
+Quiz questions in EduBot are generated in real-time by the LLM (Llama 3 via Ollama) based on the calculated required difficulty level.
+The difficulty of a question is a floating-point number, typically from 0.1 (easy) to 0.9 (hard).
